@@ -1,0 +1,13 @@
+misiones: 
+  - id: 1 
+    nombre: "Mata 10 zombies" 
+    descripcion: "Mata 10 zombies." 
+    dificultad: facil 
+    recompensa: 50 
+    requiere_aliado: false 
+  - id: 2 
+    nombre: "Mata 20 esqueletos con aliado" 
+    descripcion: "Mata 20 esqueletos junto a un compañero." 
+    dificultad: medio 
+    recompensa: 150 
+    requiere_aliado: true 
